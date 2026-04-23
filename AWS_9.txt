@@ -1,0 +1,32 @@
+// Deploy a project from GitHub to EC2.
+
+pwd
+
+sudo apt-get update
+
+sudo apt-get upgrade
+
+sudo apt-get install nginx
+
+nginx -v
+
+curl -SL https://deb.nodesource.com/setup_16.x|sudo -E bash
+
+sudo apt install nodejs
+
+nodejs -v
+
+git clone https://github.com/sudip7407/Repo1.git
+
+ls
+
+cd Repo1
+
+ls
+
+npm install
+
+npm -v
+
+node index.js
+
